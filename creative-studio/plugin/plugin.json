@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bimja-creative-studio",
+  "version": "0.1.0",
+  "description": "Create original BIM tutorials, reels and model films using traceable footage, natural narration and verified editing workflows.",
+  "author": {
+    "name": "Angad Tiwari"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BIMja Creative Studio",
+        "shortDescription": "BIM films and visual lessons",
+        "longDescription": "A private skills collection for reference-led BIMja reels, accurate 3D explainers, authentic software demonstrations, narration, privacy checks and reproducible export. Uses available execution tools; skills alone do not install an editing engine or provide hosted rendering.",
+        "developerName": "Angad Tiwari",
+        "category": "Creativity",
+        "capabilities": [],
+        "defaultPrompt": "Create an original BIMja reel with a clear visual explanation, authentic demonstration and natural female narration."
+      }
+    }
+  }
+}
