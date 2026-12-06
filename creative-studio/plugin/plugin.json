@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bimja-creative-studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create original BIM tutorials, reels and model films using traceable footage, natural narration and verified editing workflows.",
   "author": {
     "name": "Angad Tiwari"

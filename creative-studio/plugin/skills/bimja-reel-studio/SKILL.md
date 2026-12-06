@@ -13,6 +13,7 @@ Read only the references needed for the current job:
 
 | Work | Reference |
 | --- | --- |
+| Browser-independent trims, reframing, captions, audio levels and finishing QA | [FFmpeg finishing](references/ffmpeg-finishing.md) |
 | Reference-led 30/60-second tutorials, 3D explanation and privacy-safe classroom edits | [Reference-led reels](references/reference-led-reels.md) |
 | Reels, storyboarding, narration, brand, client films, music-only cuts and episodes | [Creative production](references/creative-production.md) |
 | Actual BIMja footage, command discovery, WebGL reference and optional WebGPU | [Live rendering](references/live-rendering.md) |
